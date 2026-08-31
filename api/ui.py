@@ -187,7 +187,7 @@ async def agent_registry_ui():
 </main>
 
 <footer>
-  <div class="footer-left">eventOS Agent Fleet v1.0.0 · Powered by Gemini 2.0 Flash + Google ADK</div>
+  <div class="footer-left">eventOS Agent Fleet v1.0.0 · Powered by Gemini 3.5 Flash + Google ADK</div>
   <div class="footer-right" style="font-size:11px;color:var(--dim);font-family:'IBM Plex Mono',monospace">Updated: {snapshot['timestamp']}</div>
 </footer>
 
@@ -692,7 +692,7 @@ DEMO_HTML = """<!DOCTYPE html>
         <div class="panel-icon icon-insight">📊</div>
         <div>
           <div class="panel-title">Executive Briefing</div>
-          <div class="panel-agent">InsightAgent · Gemini 2.0 Flash</div>
+          <div class="panel-agent">InsightAgent · Gemini 3.5 Flash</div>
         </div>
       </div>
       <p class="panel-desc">InsightAgent synthesizes live event KPIs into an executive briefing with actionable recommendations and risk horizon analysis.</p>
